@@ -5,3 +5,8 @@ build/
 dist/
 *.spec
 .env
+app.py
+gui_automation_backup.py
+gui_backup.py
+gui_before_button_removal.py
+gui_old.py
